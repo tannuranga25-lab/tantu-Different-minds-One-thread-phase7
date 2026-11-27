@@ -1,0 +1,284 @@
+
+/* Global styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.landing-page {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Hero section */
+.hero {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 100px 24px 80px;
+}
+
+.hero__eyebrow {
+  color: #67e8f9;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  max-width: 850px;
+  margin: 20px 0;
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.hero__description {
+  max-width: 620px;
+  color: #cbd5e1;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+/* Features */
+.features,
+.about {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+.features h2,
+.about h2 {
+  margin-bottom: 28px;
+  font-size: clamp(26px, 4vw, 36px);
+}
+
+.features__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  padding: 28px;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  background-color: #172337;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: #8b5cf6;
+}
+
+.feature-card h3 {
+  margin-top: 0;
+  font-size: 19px;
+}
+
+.feature-card p,
+.about p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.about {
+  padding-bottom: 100px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .navbar {
+    gap: 16px;
+    padding: 18px 5%;
+  }
+
+  .navbar__links {
+    gap: 16px;
+  }
+
+  .hero {
+    padding-top: 75px;
+  }
+
+  .features__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 560px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .navbar__logo {
+    font-size: 19px;
+  }
+
+  .navbar__links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    padding-top: 8px;
+  }
+
+  .navbar__cta {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 60px 20px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .hero__description {
+    font-size: 15px;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .features,
+  .about {
+    padding: 40px 20px;
+  }
+
+  .features__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    padding: 22px;
+  }
+}
+
+
+/* Button ui */
+
+.button {
+  display: inline-flex;
+  margin: 5px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.button--primary {
+  background-color: #7c3aed;
+  color: white;
+}
+
+.button--primary:hover {
+  background-color: #6d28d9;
+}
+
+.button--secondary {
+  background-color: transparent;
+  border-color: #64748b;
+  color: #e2e8f0;
+}
+
+.button--secondary:hover {
+  background-color: #1e293b;
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+
+/* navbar */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 6%;
+  border-bottom: 1px solid #263244;
+  background-color: #0f172a;
+}
+
+.navbar__logo {
+  color: #f8fafc;
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar__logo span {
+  color: #a78bfa;
+}
+
+.navbar__links {
+  display: flex;
+  gap: 28px;
+}
+
+.navbar__links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.navbar__links a:hover {
+  color: #a78bfa;
+}
+
+.navbar__cta {
+  padding: 10px 16px;
+  border-radius: 8px;
+  background-color: #7c3aed;
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.navbar__cta:hover {
+  background-color: #6d28d9;
+}
+
+
+
+.hero__message {
+  margin-top: 20px;
+  color: #a7f3d0;
+  font-weight: 600;
+}
